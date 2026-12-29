@@ -102,7 +102,7 @@ section{padding:80px 0 0}
 .ai3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}
 .ai3>div{min-width:0;border-top:2px solid var(--accent);padding-top:14px}
 @supports (grid-template-rows:subgrid){.ai3>div{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}.ai3>div .g{align-self:stretch}}
-@media print{.ai3>div{display:block;grid-row:auto;break-inside:avoid}}
+@media print{.ai3>div{display:block;grid-row:auto;break-inside:avoid}.aisec{break-before:page;page-break-before:always}}
 .ai3 .k{font-size:11.5px;font-weight:600;letter-spacing:0.05em;color:var(--accent);text-transform:uppercase}
 .ai3 h3{margin:6px 0 10px;font-size:19px;font-weight:700;letter-spacing:-0.025em}
 .ai3 ul{margin:0;padding:0;list-style:none}
@@ -615,7 +615,6 @@ footer p{margin:18px 0 0;color:var(--mute);font-size:14.5px}
 
 <footer>
   <div class="big">AI는 <span class="en">fast</span>하게,<br>기준과 운영은 단단하게.</div>
-  <p>연락처와 이력서는 지원서에 함께 첨부합니다. 프로젝트의 실제 화면과 코드는 면접에서 직접 보여드릴 수 있습니다.</p>
 </footer>
 
 </div>
